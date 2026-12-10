@@ -38,7 +38,7 @@
 <!-- ============================== ENGLISH ============================== -->
 <div id="en" lang="en">
   <h1>Adam's Adventure 3D - Privacy Policy</h1>
-  <p class="updated">Last updated: November 18, 2026</p>
+  <p class="updated">Last updated: December 10, 2026</p>
   <p class="langswitch"><a href="?lang=fi">Suomeksi</a></p>
 
   <p>This privacy policy describes how the mobile game "Adam's Adventure 3D" ("the App") collects, uses, shares and protects information when you play.</p>
@@ -49,9 +49,10 @@
   <div class="summary">
     <strong>In short</strong>
     <ul>
-      <li>There are no accounts and no sign-in. The App never asks for your real name, email address or phone number.</li>
-      <li>Your progress is saved only on your device.</li>
-      <li>When online play is on, the App connects to our game server so that players can see each other in the shared world. Your player name, your character's appearance and your position are visible to players near you. The server keeps this only while you are connected. You can turn online play off at any time (<em>Pause &rarr; ONLINE: OFF</em>).</li>
+      <li>There is no sign-in. The App never asks for your real name, email address or phone number. Instead it creates a random account code on your device.</li>
+      <li>The App needs an internet connection. Your progress is saved on your device and on our game server (cloud save) under that random code, so that you can bring your hero to a new phone.</li>
+      <li>You can buy optional items with real money through Google Play. Google handles the payment and we never see your card details. We use RevenueCat to confirm purchases.</li>
+      <li>When the shared online world is available and online play is on, your player name, your character's appearance and your position are visible to players near you. You can turn online play off (<em>Pause &rarr; ONLINE: OFF</em>).</li>
       <li>The App shows optional rewarded ads with Google AdMob. In the European Economic Area, the United Kingdom and Switzerland we ask for your consent first.</li>
       <li>The App does not use analytics or crash-reporting tools and does not ask for location, contacts, camera, microphone or storage permissions.</li>
     </ul>
@@ -59,12 +60,22 @@
 
   <h2>2. Information we process</h2>
 
-  <h3>2.1 Shared online world</h3>
-  <p>When online play is on and you are in the game world, the App sends the following to our game server: your player name (created automatically, for example "Adam4821", and changeable in the pause menu), a description of your character's appearance and equipment (gear, hairstyle, outfit, weapon), your side in the game (citizen, outlaw or demon), your hero level and a few combat values (such as maximum health and weapon damage), your position and movement in the game world about ten times per second, and combat events between players. The server gives you a random session number each time you connect; it is not linked to your identity, your Google account or your device's advertising ID.</p>
-  <p><strong>Your player name, appearance, position and health are visible to other players near you.</strong> The server only passes this information on to other connected players. It is held in the server's memory while you are connected and is not stored after you leave.</p>
-  <p>The game server runs on Cloudflare (Cloudflare Workers and Durable Objects). To deliver connections and to limit abuse (rate limiting and a limit on connections from the same address), Cloudflare and our server process the IP address of your connection while you are connected; we do not store IP addresses.</p>
+  <h3>2.1 Account code and cloud save</h3>
+  <p>When you first start the App, it creates a random secret on your device. The App shows it to you as your <strong>account code</strong>. The code is not linked to your name, your email address, your Google account or your device's advertising ID. Anyone who has the code can load your hero, so keep it to yourself.</p>
+  <p>While you play, the App sends your saved game to our game server (at most about once a minute, and when the App goes to the background). Under an identifier derived from your code, the server stores: your saved game (adventure and quest progress, equipment, coins, hero level, skills, settings and your player name), the previous version of it as a backup, the time and version number of the save, and a random tag that tells your devices apart. Your player name is created automatically (for example "Adam4821") and you can change it in the pause menu; please do not use your real name.</p>
+  <p>With the account code you can load the cloud save on another device or after reinstalling the App.</p>
 
-  <h3>2.2 Advertising (Google AdMob)</h3>
+  <h3>2.2 Purchases and the in-game economy</h3>
+  <p>The App offers optional purchases (the Hero Pass, coin packs and Aether packs). Purchases are made through Google Play billing. Google processes the payment under its own privacy policy; we do not receive your name, email address or payment card details.</p>
+  <p>To confirm purchases we use RevenueCat. The App gives RevenueCat a random purchase identifier derived from your account code. RevenueCat processes your purchase records (product, time, price, store country and the Google Play transaction identifier), technical information about your device and the App (such as device model, operating-system version, App version and language) and the IP address of the connection. More information: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy policy</a>.</p>
+  <p>Our game server asks RevenueCat which purchases belong to your identifier and stores, under the same identifier, the transactions it has credited, your Aether balance and what you have spent it on. To keep the game fair, the server also keeps records of rare items you have found and, when the player marketplace is open, your marketplace wallet, the items you may sell and your listings. Other players see a listing's item and price, not your name.</p>
+
+  <h3>2.3 Shared online world</h3>
+  <p>The shared online world may not be available in every version of the App. When it is available, online play is on and you are in the game world, the App sends the following to our game server: your player name, a description of your character's appearance and equipment (gear, hairstyle, outfit, weapon), your side in the game (citizen, outlaw or demon), your hero level and a few combat values (such as maximum health and weapon damage), your position and movement in the game world about ten times per second, and combat events between players. The server gives you a random session number each time you connect; it is not linked to your identity, your Google account or your device's advertising ID.</p>
+  <p><strong>Your player name, appearance, position and health are visible to other players near you.</strong> The server only passes this information on to other connected players. It is held in the server's memory while you are connected and is not stored after you leave.</p>
+  <p>The game server runs on Cloudflare (Cloudflare Workers and Durable Objects). To deliver connections and to limit abuse (rate limiting and a limit on connections from the same address), Cloudflare and our server process the IP address of your connection; we do not store IP addresses.</p>
+
+  <h3>2.4 Advertising (Google AdMob)</h3>
   <p>The App shows optional rewarded video ads: you can choose to watch one to triple a quest reward or to get back up where you fell. To show and measure ads, Google AdMob may collect and process, among other things, your device's advertising ID, IP address (which can be used to estimate an approximate location), device and operating-system information, diagnostic data and information about ad interactions. We receive only aggregated ad performance reports.</p>
   <ul>
     <li>In the European Economic Area, the United Kingdom and Switzerland we ask for your consent through Google's consent form before ads are requested. To change your choice, clear the App's data in your Android settings; the consent form is then shown again.</li>
@@ -72,44 +83,48 @@
     <li>More information: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
   </ul>
 
-  <h3>2.3 Data stored only on your device</h3>
-  <p>Your game progress (adventure, quests, equipment, coins, hero level and skills), your player name and your settings (graphics, music, online play) are stored in the App's local storage on your device. Only the online data described in section 2.1 leaves your device.</p>
+  <h3>2.5 Data stored on your device</h3>
+  <p>Your saved game, your account code, your player name and your settings (graphics, music, online play) are also stored in the App's local storage on your device.</p>
 
-  <h3>2.4 Device features</h3>
+  <h3>2.6 Device features</h3>
   <p>The App uses your device's vibration motor for feedback when you are hit. This is used only on your device and nothing is stored or sent.</p>
 
-  <h3>2.5 No analytics or crash reporting</h3>
-  <p>We do not use analytics or crash-reporting tools. Google (AdMob, Google Play) and Cloudflare may process technical data such as IP addresses as part of providing their services.</p>
+  <h3>2.7 No analytics or crash reporting</h3>
+  <p>We do not use analytics or crash-reporting tools. Google (AdMob, Google Play), RevenueCat and Cloudflare may process technical data such as IP addresses as part of providing their services.</p>
 
   <h2>3. Why we process data (legal bases)</h2>
   <ul>
-    <li><strong>Providing the game and its shared online world</strong> (contract): passing your character and position to nearby players while you play online.</li>
-    <li><strong>Consent</strong>: ads and ad personalization in the EEA, the UK and Switzerland. You can withdraw consent at any time (section 2.2).</li>
-    <li><strong>Legitimate interests</strong>: protecting the service against abuse, and (outside the EEA, the UK and Switzerland) showing ads that fund the free game.</li>
+    <li><strong>Providing the game</strong> (contract): keeping your cloud save, delivering what you have bought, running the in-game economy, and passing your character and position to nearby players while you play online.</li>
+    <li><strong>Consent</strong>: ads and ad personalization in the EEA, the UK and Switzerland. You can withdraw consent at any time (section 2.4).</li>
+    <li><strong>Legal obligations</strong>: keeping records of purchases where accounting or consumer law requires it.</li>
+    <li><strong>Legitimate interests</strong>: protecting the service against abuse and cheating, and (outside the EEA, the UK and Switzerland) showing ads that fund the free game.</li>
   </ul>
   <p>We do not sell your personal data.</p>
 
   <h2>4. Who we share data with</h2>
-  <p>Only with service providers that help us run the App: Google (AdMob, Google Play) and Cloudflare (game server hosting). Your player name, appearance and position are visible to other players near you in the online world. We do not share your data with anyone else, except where the law requires.</p>
+  <p>Only with service providers that help us run the App: Google (AdMob, Google Play), RevenueCat (purchase confirmation) and Cloudflare (game server hosting). Your player name, appearance and position are visible to other players near you in the online world. We do not share your data with anyone else, except where the law requires.</p>
 
   <h2>5. International transfers</h2>
-  <p>Google and Cloudflare may process data on servers outside your country, including in the United States. They rely on safeguards such as the EU Standard Contractual Clauses or the EU-US Data Privacy Framework.</p>
+  <p>Google, RevenueCat and Cloudflare may process data on servers outside your country, including in the United States. They rely on safeguards such as the EU Standard Contractual Clauses or the EU-US Data Privacy Framework.</p>
 
   <h2>6. How long we keep data</h2>
   <ul>
-    <li>Data stored only on your device stays until you uninstall the App or clear its data.</li>
-    <li>Online data (section 2.1) is held only while you are connected and is not stored after you leave.</li>
-    <li>Ad data held by Google is kept according to Google's own policies.</li>
+    <li>Data stored on your device stays until you uninstall the App or clear its data.</li>
+    <li>Your cloud save and your economy records (sections 2.1 and 2.2) are kept until you ask us to delete them or the game service is closed.</li>
+    <li>Purchase records are kept as long as the law requires.</li>
+    <li>Shared online world data (section 2.3) is held only while you are connected and is not stored after you leave.</li>
+    <li>Ad data held by Google and purchase data held by Google and RevenueCat are kept according to their own policies.</li>
   </ul>
 
   <h2>7. Security</h2>
-  <p>Online data is transmitted over encrypted connections (WSS/TLS). The game server checks the size and format of every message and limits the number of messages and connections. No method of storage or transmission is completely secure.</p>
+  <p>Data is transmitted over encrypted connections (HTTPS and WSS/TLS). Your cloud save can be opened only with your account code. The game server checks the size and format of every message and limits the number of messages and connections. No method of storage or transmission is completely secure.</p>
 
   <h2 id="delete">8. Deleting your data</h2>
-  <p>Online data is not stored after you leave the online world, so there is nothing to delete on our server. To stop sending it, turn online play off (<em>Pause &rarr; ONLINE: OFF</em>).</p>
-  <p>Data stored on your device is removed when you uninstall the App or clear its data.</p>
+  <p>To have your cloud save and your economy records deleted from our server, email <a href="mailto:nikandagames@gmail.com">nikandagames@gmail.com</a> and include your account code (it is the only way we can find your data, because we do not know who you are). We delete the data within 30 days. Purchase records that the law requires us to keep are not deleted.</p>
+  <p>Shared online world data is not stored after you leave, so there is nothing to delete. To stop sending it, turn online play off (<em>Pause &rarr; ONLINE: OFF</em>).</p>
+  <p>Data stored on your device is removed when you uninstall the App or clear its data. This does not delete the cloud save.</p>
   <p>If you have questions or a request about your data, email <a href="mailto:nikandagames@gmail.com">nikandagames@gmail.com</a>. We will answer within 30 days.</p>
-  <p>Ad data held by Google can be managed in your Android settings (section 2.2) and your Google account.</p>
+  <p>Ad data held by Google can be managed in your Android settings (section 2.4) and your Google account. Your Google Play purchase history can be seen in your Google account.</p>
 
   <h2>9. Your rights and choices</h2>
   <p>If you live in the European Economic Area or the United Kingdom, you have the right to access your data, correct it, have it erased, restrict or object to its processing, receive it in a portable form, and withdraw consent at any time (this does not affect processing that took place before). Residents of some other regions (for example some US states) have similar rights. To use your rights, use the in-App options above or email us. You may also complain to your local data protection authority; in Finland this is the Office of the Data Protection Ombudsman (<a href="https://tietosuoja.fi" target="_blank" rel="noopener">tietosuoja.fi</a>).</p>
@@ -128,7 +143,7 @@
 <div id="fi" lang="fi">
   <hr class="sep" id="fi-alku">
   <h1>Adam's Adventure 3D - Tietosuojaseloste</h1>
-  <p class="updated">Päivitetty viimeksi: 18. marraskuuta 2026</p>
+  <p class="updated">Päivitetty viimeksi: 10. joulukuuta 2026</p>
   <p class="langswitch"><a href="?lang=en">English</a></p>
 
   <p>Tässä tietosuojaselosteessa kerrotaan, miten mobiilipeli "Adam's Adventure 3D" ("sovellus") kerää, käyttää, luovuttaa ja suojaa tietoja pelatessasi.</p>
@@ -139,9 +154,10 @@
   <div class="summary">
     <strong>Lyhyesti</strong>
     <ul>
-      <li>Sovelluksessa ei ole käyttäjätilejä eikä kirjautumista. Sovellus ei koskaan kysy oikeaa nimeäsi, sähköpostiosoitettasi tai puhelinnumeroasi.</li>
-      <li>Pelin eteneminen tallennetaan vain laitteellesi.</li>
-      <li>Kun verkkopeli on päällä, sovellus ottaa yhteyden pelipalvelimeemme, jotta pelaajat näkevät toisensa yhteisessä maailmassa. Pelaajanimesi, hahmosi ulkonäkö ja sijaintisi näkyvät lähelläsi oleville pelaajille. Palvelin pitää näitä tietoja vain yhteyden ajan. Voit kytkeä verkkopelin pois milloin tahansa (<em>Pause &rarr; ONLINE: OFF</em>).</li>
+      <li>Sovelluksessa ei ole kirjautumista. Sovellus ei koskaan kysy oikeaa nimeäsi, sähköpostiosoitettasi tai puhelinnumeroasi. Sen sijaan se luo laitteellesi satunnaisen tilikoodin.</li>
+      <li>Sovellus tarvitsee verkkoyhteyden. Pelin eteneminen tallennetaan laitteellesi ja pelipalvelimellemme (pilvitallennus) tuon satunnaisen koodin alle, jotta voit siirtää sankarisi uuteen puhelimeen.</li>
+      <li>Voit ostaa vapaaehtoisia tuotteita oikealla rahalla Google Playn kautta. Google käsittelee maksun, emmekä me näe korttitietojasi. Ostojen vahvistamiseen käytämme RevenueCat-palvelua.</li>
+      <li>Kun yhteinen verkkomaailma on käytettävissä ja verkkopeli on päällä, pelaajanimesi, hahmosi ulkonäkö ja sijaintisi näkyvät lähelläsi oleville pelaajille. Voit kytkeä verkkopelin pois (<em>Pause &rarr; ONLINE: OFF</em>).</li>
       <li>Sovellus näyttää vapaaehtoisia Google AdMob -palkkiomainoksia. ETA-alueella, Isossa-Britanniassa ja Sveitsissä pyydämme ensin suostumuksesi.</li>
       <li>Sovellus ei käytä analytiikka- tai kaatumisraportointityökaluja eikä pyydä sijainti-, yhteystieto-, kamera-, mikrofoni- tai tallennustilaoikeuksia.</li>
     </ul>
@@ -149,12 +165,22 @@
 
   <h2>2. Käsittelemämme tiedot</h2>
 
-  <h3>2.1 Yhteinen verkkomaailma</h3>
-  <p>Kun verkkopeli on päällä ja olet pelimaailmassa, sovellus lähettää pelipalvelimellemme: pelaajanimesi (luodaan automaattisesti, esimerkiksi "Adam4821", ja voit vaihtaa sen taukovalikosta), kuvauksen hahmosi ulkonäöstä ja varusteista (varusteet, kampaus, asu, ase), puolesi pelissä (kansalainen, rikollinen tai demoni), sankaritasosi ja muutaman taisteluarvon (kuten enimmäiselämä ja aseen vahinko), sijaintisi ja liikkeesi pelimaailmassa noin kymmenen kertaa sekunnissa sekä pelaajien väliset taistelutapahtumat. Palvelin antaa sinulle satunnaisen istuntonumeron jokaisella yhteydellä; sitä ei ole yhdistetty henkilöllisyyteesi, Google-tiliisi eikä laitteesi mainostunnisteeseen.</p>
-  <p><strong>Pelaajanimesi, ulkonäkösi, sijaintisi ja elämäsi näkyvät lähelläsi oleville pelaajille.</strong> Palvelin välittää nämä tiedot vain muille yhteydessä oleville pelaajille. Tiedot ovat palvelimen muistissa yhteyden ajan, eikä niitä tallenneta sen jälkeen, kun poistut.</p>
-  <p>Pelipalvelin toimii Cloudflaren palveluissa (Cloudflare Workers ja Durable Objects). Yhteyksien välittämiseksi ja väärinkäytön rajoittamiseksi (pyyntöjen määrän ja samasta osoitteesta tulevien yhteyksien rajoitus) Cloudflare ja palvelimemme käsittelevät yhteytesi IP-osoitetta yhteyden ajan; me emme tallenna IP-osoitteita.</p>
+  <h3>2.1 Tilikoodi ja pilvitallennus</h3>
+  <p>Kun käynnistät sovelluksen ensimmäisen kerran, se luo laitteellesi satunnaisen salaisuuden. Sovellus näyttää sen sinulle <strong>tilikoodina</strong> (account code). Koodia ei ole yhdistetty nimeesi, sähköpostiosoitteeseesi, Google-tiliisi eikä laitteesi mainostunnisteeseen. Kuka tahansa, jolla on koodi, voi ladata sankarisi, joten pidä se omana tietonasi.</p>
+  <p>Pelatessasi sovellus lähettää pelitallennuksesi pelipalvelimellemme (enintään noin kerran minuutissa ja kun sovellus siirtyy taustalle). Palvelin tallentaa koodistasi johdetun tunnisteen alle: pelitallennuksesi (seikkailun ja tehtävien eteneminen, varusteet, kolikot, sankaritaso, taidot, asetukset ja pelaajanimesi), sen edellisen version varmuuskopiona, tallennuksen ajan ja versionumeron sekä satunnaisen tunnisteen, joka erottaa laitteesi toisistaan. Pelaajanimesi luodaan automaattisesti (esimerkiksi "Adam4821"), ja voit vaihtaa sen taukovalikosta; älä käytä oikeaa nimeäsi.</p>
+  <p>Tilikoodilla voit ladata pilvitallennuksen toiselle laitteelle tai sovelluksen uudelleenasennuksen jälkeen.</p>
 
-  <h3>2.2 Mainonta (Google AdMob)</h3>
+  <h3>2.2 Ostot ja pelin sisäinen talous</h3>
+  <p>Sovelluksessa on vapaaehtoisia ostoja (Hero Pass, kolikkopaketit ja Aether-paketit). Ostot tehdään Google Playn laskutuksen kautta. Google käsittelee maksun oman tietosuojakäytäntönsä mukaisesti; me emme saa nimeäsi, sähköpostiosoitettasi emmekä maksukorttisi tietoja.</p>
+  <p>Ostojen vahvistamiseen käytämme RevenueCat-palvelua. Sovellus antaa RevenueCatille tilikoodistasi johdetun satunnaisen ostotunnisteen. RevenueCat käsittelee ostotietojasi (tuote, aika, hinta, kaupan maa ja Google Playn tapahtumatunniste), teknisiä tietoja laitteestasi ja sovelluksesta (kuten laitemalli, käyttöjärjestelmän versio, sovelluksen versio ja kieli) sekä yhteyden IP-osoitetta. Lisätietoja: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCatin tietosuojakäytäntö</a>.</p>
+  <p>Pelipalvelimemme kysyy RevenueCatilta, mitkä ostot kuuluvat tunnisteellesi, ja tallentaa saman tunnisteen alle hyvittämänsä tapahtumat, Aether-saldosi ja sen, mihin olet käyttänyt sitä. Pelin reiluuden varmistamiseksi palvelin pitää kirjaa myös löytämistäsi harvinaisista tavaroista sekä, kun pelaajien markkina on auki, markkinalompakostasi, tavaroista joita saat myydä ja myynti-ilmoituksistasi. Muut pelaajat näkevät ilmoituksesta tavaran ja hinnan, eivät nimeäsi.</p>
+
+  <h3>2.3 Yhteinen verkkomaailma</h3>
+  <p>Yhteinen verkkomaailma ei välttämättä ole käytettävissä kaikissa sovelluksen versioissa. Kun se on käytettävissä, verkkopeli on päällä ja olet pelimaailmassa, sovellus lähettää pelipalvelimellemme: pelaajanimesi, kuvauksen hahmosi ulkonäöstä ja varusteista (varusteet, kampaus, asu, ase), puolesi pelissä (kansalainen, rikollinen tai demoni), sankaritasosi ja muutaman taisteluarvon (kuten enimmäiselämä ja aseen vahinko), sijaintisi ja liikkeesi pelimaailmassa noin kymmenen kertaa sekunnissa sekä pelaajien väliset taistelutapahtumat. Palvelin antaa sinulle satunnaisen istuntonumeron jokaisella yhteydellä; sitä ei ole yhdistetty henkilöllisyyteesi, Google-tiliisi eikä laitteesi mainostunnisteeseen.</p>
+  <p><strong>Pelaajanimesi, ulkonäkösi, sijaintisi ja elämäsi näkyvät lähelläsi oleville pelaajille.</strong> Palvelin välittää nämä tiedot vain muille yhteydessä oleville pelaajille. Tiedot ovat palvelimen muistissa yhteyden ajan, eikä niitä tallenneta sen jälkeen, kun poistut.</p>
+  <p>Pelipalvelin toimii Cloudflaren palveluissa (Cloudflare Workers ja Durable Objects). Yhteyksien välittämiseksi ja väärinkäytön rajoittamiseksi (pyyntöjen määrän ja samasta osoitteesta tulevien yhteyksien rajoitus) Cloudflare ja palvelimemme käsittelevät yhteytesi IP-osoitetta; me emme tallenna IP-osoitteita.</p>
+
+  <h3>2.4 Mainonta (Google AdMob)</h3>
   <p>Sovellus näyttää vapaaehtoisia palkkiovideomainoksia: voit katsoa mainoksen kolminkertaistaaksesi tehtäväpalkkion tai noustaksesi ylös kaatumispaikallasi. Mainosten näyttämiseksi ja mittaamiseksi Google AdMob voi kerätä ja käsitellä muun muassa laitteesi mainostunnistetta, IP-osoitetta (josta voidaan arvioida likimääräinen sijainti), laite- ja käyttöjärjestelmätietoja, diagnostiikkatietoja sekä tietoja mainosten käytöstä. Saamme vain koottuja raportteja mainosten toiminnasta.</p>
   <ul>
     <li>ETA-alueella, Isossa-Britanniassa ja Sveitsissä pyydämme suostumuksesi Googlen suostumuslomakkeella ennen mainosten pyytämistä. Voit muuttaa valintaasi tyhjentämällä sovelluksen tiedot Androidin asetuksista; suostumuslomake näytetään silloin uudelleen.</li>
@@ -162,44 +188,48 @@
     <li>Lisätietoja: <a href="https://policies.google.com/technologies/partner-sites?hl=fi" target="_blank" rel="noopener">Miten Google käyttää palveluitaan käyttävien sivustojen ja sovellusten tietoja</a></li>
   </ul>
 
-  <h3>2.3 Vain laitteellesi tallennetut tiedot</h3>
-  <p>Pelin eteneminen (seikkailu, tehtävät, varusteet, kolikot, sankaritaso ja taidot), pelaajanimesi ja asetuksesi (grafiikka, musiikki, verkkopeli) tallennetaan sovelluksen paikalliseen tallennustilaan laitteellesi. Laitteeltasi lähtevät vain kohdassa 2.1 kuvatut verkkotiedot.</p>
+  <h3>2.5 Laitteellesi tallennetut tiedot</h3>
+  <p>Pelitallennuksesi, tilikoodisi, pelaajanimesi ja asetuksesi (grafiikka, musiikki, verkkopeli) tallennetaan myös sovelluksen paikalliseen tallennustilaan laitteellesi.</p>
 
-  <h3>2.4 Laitteen ominaisuudet</h3>
+  <h3>2.6 Laitteen ominaisuudet</h3>
   <p>Sovellus käyttää laitteesi värinämoottoria palautteena, kun hahmoosi osuu. Tätä käytetään vain laitteellasi, eikä mitään tallenneta tai lähetetä.</p>
 
-  <h3>2.5 Ei analytiikkaa eikä kaatumisraportointia</h3>
-  <p>Emme käytä analytiikka- tai kaatumisraportointityökaluja. Google (AdMob, Google Play) ja Cloudflare voivat käsitellä teknisiä tietoja, kuten IP-osoitteita, palveluidensa tarjoamisen yhteydessä.</p>
+  <h3>2.7 Ei analytiikkaa eikä kaatumisraportointia</h3>
+  <p>Emme käytä analytiikka- tai kaatumisraportointityökaluja. Google (AdMob, Google Play), RevenueCat ja Cloudflare voivat käsitellä teknisiä tietoja, kuten IP-osoitteita, palveluidensa tarjoamisen yhteydessä.</p>
 
   <h2>3. Käsittelyn perusteet</h2>
   <ul>
-    <li><strong>Pelin ja sen yhteisen verkkomaailman tarjoaminen</strong> (sopimus): hahmosi ja sijaintisi välittäminen lähellä oleville pelaajille, kun pelaat verkossa.</li>
-    <li><strong>Suostumus</strong>: mainokset ja mainosten personointi ETA-alueella, Isossa-Britanniassa ja Sveitsissä. Voit perua suostumuksesi milloin tahansa (kohta 2.2).</li>
-    <li><strong>Oikeutettu etu</strong>: palvelun suojaaminen väärinkäytöltä ja (ETA-alueen, Ison-Britannian ja Sveitsin ulkopuolella) maksuttoman pelin rahoittavien mainosten näyttäminen.</li>
+    <li><strong>Pelin tarjoaminen</strong> (sopimus): pilvitallennuksesi säilyttäminen, ostamiesi tuotteiden toimittaminen, pelin sisäisen talouden ylläpito sekä hahmosi ja sijaintisi välittäminen lähellä oleville pelaajille, kun pelaat verkossa.</li>
+    <li><strong>Suostumus</strong>: mainokset ja mainosten personointi ETA-alueella, Isossa-Britanniassa ja Sveitsissä. Voit perua suostumuksesi milloin tahansa (kohta 2.4).</li>
+    <li><strong>Lakisääteinen velvoite</strong>: ostotietojen säilyttäminen silloin, kun kirjanpito- tai kuluttajalainsäädäntö sitä edellyttää.</li>
+    <li><strong>Oikeutettu etu</strong>: palvelun suojaaminen väärinkäytöltä ja huijaamiselta sekä (ETA-alueen, Ison-Britannian ja Sveitsin ulkopuolella) maksuttoman pelin rahoittavien mainosten näyttäminen.</li>
   </ul>
   <p>Emme myy henkilötietojasi.</p>
 
   <h2>4. Kenelle tietoja luovutetaan</h2>
-  <p>Vain palveluntarjoajille, jotka auttavat meitä sovelluksen ylläpidossa: Google (AdMob, Google Play) ja Cloudflare (pelipalvelin). Pelaajanimesi, ulkonäkösi ja sijaintisi näkyvät lähelläsi oleville pelaajille verkkomaailmassa. Emme luovuta tietojasi muille, paitsi jos laki sitä edellyttää.</p>
+  <p>Vain palveluntarjoajille, jotka auttavat meitä sovelluksen ylläpidossa: Google (AdMob, Google Play), RevenueCat (ostojen vahvistaminen) ja Cloudflare (pelipalvelin). Pelaajanimesi, ulkonäkösi ja sijaintisi näkyvät lähelläsi oleville pelaajille verkkomaailmassa. Emme luovuta tietojasi muille, paitsi jos laki sitä edellyttää.</p>
 
   <h2>5. Tietojen siirrot</h2>
-  <p>Google ja Cloudflare voivat käsitellä tietoja asuinmaasi ulkopuolella sijaitsevilla palvelimilla, myös Yhdysvalloissa. Ne käyttävät suojakeinoja, kuten EU:n vakiosopimuslausekkeita tai EU:n ja Yhdysvaltojen välistä tietosuojakehystä.</p>
+  <p>Google, RevenueCat ja Cloudflare voivat käsitellä tietoja asuinmaasi ulkopuolella sijaitsevilla palvelimilla, myös Yhdysvalloissa. Ne käyttävät suojakeinoja, kuten EU:n vakiosopimuslausekkeita tai EU:n ja Yhdysvaltojen välistä tietosuojakehystä.</p>
 
   <h2>6. Säilytysajat</h2>
   <ul>
-    <li>Vain laitteellesi tallennetut tiedot säilyvät, kunnes poistat sovelluksen tai tyhjennät sen tiedot.</li>
-    <li>Verkkotiedot (kohta 2.1) ovat palvelimella vain yhteyden ajan, eikä niitä tallenneta sen jälkeen, kun poistut.</li>
-    <li>Googlen hallussa olevat mainostiedot säilytetään Googlen omien käytäntöjen mukaisesti.</li>
+    <li>Laitteellesi tallennetut tiedot säilyvät, kunnes poistat sovelluksen tai tyhjennät sen tiedot.</li>
+    <li>Pilvitallennuksesi ja taloustietosi (kohdat 2.1 ja 2.2) säilytetään, kunnes pyydät niiden poistamista tai pelipalvelu lopetetaan.</li>
+    <li>Ostotiedot säilytetään niin kauan kuin laki edellyttää.</li>
+    <li>Yhteisen verkkomaailman tiedot (kohta 2.3) ovat palvelimella vain yhteyden ajan, eikä niitä tallenneta sen jälkeen, kun poistut.</li>
+    <li>Googlen hallussa olevat mainostiedot sekä Googlen ja RevenueCatin hallussa olevat ostotiedot säilytetään niiden omien käytäntöjen mukaisesti.</li>
   </ul>
 
   <h2>7. Tietoturva</h2>
-  <p>Verkkotiedot siirretään salattuja yhteyksiä (WSS/TLS) pitkin. Pelipalvelin tarkistaa jokaisen viestin koon ja muodon ja rajoittaa viestien ja yhteyksien määrää. Mikään tallennus- tai siirtotapa ei ole täysin turvallinen.</p>
+  <p>Tiedot siirretään salattuja yhteyksiä (HTTPS ja WSS/TLS) pitkin. Pilvitallennuksesi voi avata vain tilikoodillasi. Pelipalvelin tarkistaa jokaisen viestin koon ja muodon ja rajoittaa viestien ja yhteyksien määrää. Mikään tallennus- tai siirtotapa ei ole täysin turvallinen.</p>
 
   <h2 id="poisto">8. Tietojen poistaminen</h2>
-  <p>Verkkotietoja ei tallenneta sen jälkeen, kun poistut verkkomaailmasta, joten palvelimellamme ei ole poistettavaa. Lopettaaksesi tietojen lähettämisen kytke verkkopeli pois (<em>Pause &rarr; ONLINE: OFF</em>).</p>
-  <p>Laitteellesi tallennetut tiedot poistuvat, kun poistat sovelluksen tai tyhjennät sen tiedot.</p>
+  <p>Jos haluat, että pilvitallennuksesi ja taloustietosi poistetaan palvelimeltamme, lähetä viesti osoitteeseen <a href="mailto:nikandagames@gmail.com">nikandagames@gmail.com</a> ja liitä mukaan tilikoodisi (se on ainoa tapa, jolla löydämme tietosi, koska emme tiedä kuka olet). Poistamme tiedot 30 päivän kuluessa. Ostotietoja, jotka laki velvoittaa säilyttämään, ei poisteta.</p>
+  <p>Yhteisen verkkomaailman tietoja ei tallenneta sen jälkeen, kun poistut, joten poistettavaa ei ole. Lopettaaksesi tietojen lähettämisen kytke verkkopeli pois (<em>Pause &rarr; ONLINE: OFF</em>).</p>
+  <p>Laitteellesi tallennetut tiedot poistuvat, kun poistat sovelluksen tai tyhjennät sen tiedot. Tämä ei poista pilvitallennusta.</p>
   <p>Jos sinulla on kysyttävää tai pyyntö tiedoistasi, lähetä viesti osoitteeseen <a href="mailto:nikandagames@gmail.com">nikandagames@gmail.com</a>. Vastaamme 30 päivän kuluessa.</p>
-  <p>Googlen hallussa olevia mainostietoja voit hallita Androidin asetuksista (kohta 2.2) ja Google-tililtäsi.</p>
+  <p>Googlen hallussa olevia mainostietoja voit hallita Androidin asetuksista (kohta 2.4) ja Google-tililtäsi. Google Play -ostohistoriasi näet Google-tililtäsi.</p>
 
   <h2>9. Oikeutesi ja valintasi</h2>
   <p>Jos asut Euroopan talousalueella tai Isossa-Britanniassa, sinulla on oikeus saada pääsy tietoihisi, oikaista ne, pyytää niiden poistamista, rajoittaa niiden käsittelyä tai vastustaa sitä, saada ne siirrettävässä muodossa sekä perua suostumuksesi milloin tahansa (peruminen ei vaikuta sitä ennen tapahtuneeseen käsittelyyn). Joidenkin muiden alueiden (esimerkiksi joidenkin Yhdysvaltojen osavaltioiden) asukkailla on vastaavia oikeuksia. Voit käyttää oikeuksiasi yllä kuvatuilla sovelluksen toiminnoilla tai sähköpostilla. Voit myös tehdä valituksen tietosuojaviranomaiselle; Suomessa se on tietosuojavaltuutetun toimisto (<a href="https://tietosuoja.fi" target="_blank" rel="noopener">tietosuoja.fi</a>).</p>
